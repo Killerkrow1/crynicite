@@ -8,7 +8,6 @@ public class MassInit {
         ModItems.registerModItems();
         ModItemGroups.registerItemGroups();
         ModBlocks.registerModBlocks();
-        ModLootTableModifiers.modifyLootTables();
         ModParticles.registerParticles();
         ModEnchantments.registerModEnchantments();
         ModEntities.registerModEntities();

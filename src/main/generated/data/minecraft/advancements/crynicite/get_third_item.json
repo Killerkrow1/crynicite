@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:crynicite/root",
+  "criteria": {
+    "has_third_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crynicite:oblitus_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.crynicite.third.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "crynicite:oblitus_block"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.crynicite.third.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_third_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -20,12 +20,6 @@ public class CleaverSword extends AxeItem implements Vanishable {
         super(toolMaterial, attackDamage, attackSpeed, settings);
     }
 
-
-    @Override
-    public ItemStack getRecipeRemainder(ItemStack stack) {
-        return new ItemStack(this);
-    }
-
     @Override
     public boolean postHit(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         ItemStack helmet = target.getEquippedStack(EquipmentSlot.HEAD);

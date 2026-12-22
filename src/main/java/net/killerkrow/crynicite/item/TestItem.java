@@ -2,7 +2,6 @@ package net.killerkrow.crynicite.item;
 
 import net.killerkrow.crynicite.entities.HeartStrainEntity;
 import net.killerkrow.crynicite.entities.SpewEntity;
-import net.killerkrow.crynicite.init.ModEffects;
 import net.killerkrow.crynicite.init.ModItems;
 import net.minecraft.block.Blocks;
 import net.minecraft.client.gui.screen.Screen;
@@ -179,8 +178,8 @@ public class TestItem extends SwordItem {
 
             user.sendMessage(Text.literal("Pyrite Dash Ability Activated."), true);
         } else if (storedStack.isOf(ModItems.AMETRINE_CORE)) {
-            user.addStatusEffect(new StatusEffectInstance(ModEffects.SPIRITED, 120, 0,
-                    false, false, false));
+            user.addStatusEffect(new StatusEffectInstance(StatusEffects.INVISIBILITY, 1200, 0,
+                    false, false));
 
             user.sendMessage(Text.literal("Ametrine Spirit Ability Activated."), true);
         }

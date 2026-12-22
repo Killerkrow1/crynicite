@@ -61,7 +61,7 @@
 
   "block.crynicite.cryseum_block": "Cryseum Block",
   "block.crynicite.cinicite_block": "Cinicite Block",
-  "block.crynicite.cynicite_block": "Cynicite Block",
+  "block.crynicite.cynicite_block": "Crynicite Block",
   "block.crynicite.end_portal_frame": "End Portal Frame",
   "tooltip.crynicite.scissorblades.tooltip": "The conjoined power of Cryseum and Cinicite.",
   "tooltip.crynicite.rightscissor.tooltip": "The power of Cinicite in your hands.",
@@ -84,5 +84,17 @@
   "item.crynicite.pyrite_core": "Pyrite Core",
   "item.crynicite.ametrine_core": "Ametrine Core",
   "item.crynicite.cryseum_core": "Cryseum Core",
-  "item.crynicite.cinicite_core": "Cinicite Core"
+  "item.crynicite.cinicite_core": "Cinicite Core",
+  "advancement.crynicite.root.title": "Aurum's Antics",
+  "advancement.crynicite.root.desc": "All Advancements surrounding Aurum's Antics",
+  "advancement.crynicite.second.title": "A Lesbian's Best Friend",
+  "advancement.crynicite.second.desc": "Scissorblades for some reason",
+  "advancement.crynicite.third.title": "Show Off",
+  "advancement.crynicite.third.desc": "Become Wealthy",
+  "advancement.crynicite.fourth.title": "Blast 2 Electric Boogaloo",
+  "advancement.crynicite.fourth.desc": "Obtain the Smoke Bombs",
+  "advancement.crynicite.fifth.title": "Cut And Cleave",
+  "advancement.crynicite.fifth.desc": "Obtain The Eversor",
+  "advancement.crynicite.full_armor.title": "Covered In... Sculk",
+  "advancement.crynicite.full_armor.description": "Obtain Full Oblitus Armor"
 }

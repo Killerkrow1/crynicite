@@ -48,7 +48,7 @@ public class ModBlocks {
                     .hardness(55).nonOpaque().collidable(true)));
 
     public static final Block OBLITUS_BLOCK = registerBlock("oblitus_block",
-            new Block(FabricBlockSettings.copyOf(Blocks.NETHERITE_BLOCK)));
+            new Block(FabricBlockSettings.copyOf(Blocks.OBSIDIAN)));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);

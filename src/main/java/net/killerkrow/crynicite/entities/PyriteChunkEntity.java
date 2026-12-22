@@ -13,7 +13,8 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
 public class PyriteChunkEntity extends ThrownItemEntity {
-    private int lifeTicks = 0;
+    private int ticksAlive = 0;
+    private static final int MAX_AGE = 1200;
     public PyriteChunkEntity(EntityType<? extends ThrownItemEntity> entityType, World world) {
         super(entityType, world);
     }
@@ -24,10 +25,12 @@ public class PyriteChunkEntity extends ThrownItemEntity {
 
     @Override
     public void tick() {
-        if (!this.getWorld().isClient()) {
-            lifeTicks++;
-            if (lifeTicks >= 300) {
-                this.discard(); // Poof after a minute, whatever it targets WILL be dead by then
+        super.tick();
+
+        if (!this.getWorld().isClient) {
+            this.ticksAlive++;
+            if (this.ticksAlive >= MAX_AGE) {
+                this.discard();
             }
         }
     }

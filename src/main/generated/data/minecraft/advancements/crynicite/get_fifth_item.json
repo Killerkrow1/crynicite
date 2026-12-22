@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:crynicite/root",
+  "criteria": {
+    "has_fifth_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crynicite:eversor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.crynicite.fifth.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "crynicite:eversor",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.crynicite.fifth.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_fifth_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

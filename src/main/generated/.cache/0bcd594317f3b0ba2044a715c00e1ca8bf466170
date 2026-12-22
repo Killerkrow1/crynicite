@@ -1,4 +1,4 @@
-// 1.20.1	2026-10-23T23:10:54.0847433	Crynicite/Recipes
+// 1.20.1	2026-12-22T11:03:06.2432404	Crynicite/Recipes
 e97c0939d6f68a360b24409dd57bbd9d79a3a560 data\crynicite\advancements\recipes\misc\ametrine_block_to.json
 fabdc45bb9f1b0919603af34834b9513ed8d0a94 data\crynicite\advancements\recipes\misc\cryseum_block_from.json
 f1facbcefcf5f6b9c2e4c7e75add3de828860068 data\crynicite\recipes\pyrite_ingot_from_smelting_raw_pyrite.json
@@ -35,8 +35,8 @@ f64e0a131ad58a16da3507521ddf00b46ed92dac data\crynicite\recipes\oblitus_chestpla
 2999c8c0db0348ce01f1e278b730ced876aa8266 data\crynicite\recipes\ametrine_block_to.json
 62ef21341a9588e9dce7a4ec319d3d0059a367e2 data\crynicite\recipes\cinicite_block_from.json
 52d2a5b7d439b057fc6cd7eb8589e3cd8c08bd97 data\crynicite\recipes\ametrine_block_from.json
-e2a8b60e15843cd6ff6f8fdd4d28c937596d2f9c data\crynicite\recipes\pyrite_block_from.json
 fa2a9db6fd5158f8a32dbab2c5683f7ae4a47652 data\crynicite\advancements\recipes\misc\cinicite_block_to.json
+e2a8b60e15843cd6ff6f8fdd4d28c937596d2f9c data\crynicite\recipes\pyrite_block_from.json
 dffc698fbf02797b8d76ff469898a5456e422809 data\crynicite\advancements\recipes\misc\oblitus_boots.json
 22dff7755e995c40df862f840c56d08fa11da63f data\crynicite\advancements\recipes\misc\pyrite_block_to.json
 dfb97dc20190a112e7639be43a79a884d50fa115 data\crynicite\advancements\recipes\misc\raw_pyrite_from_smelting_deepslate_pyrite_ore.json

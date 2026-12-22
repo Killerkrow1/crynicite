@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:crynicite/root",
+  "criteria": {
+    "has_fourth_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crynicite:pyrite_smoke_bomb"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.crynicite.fourth.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "crynicite:pyrite_smoke_bomb"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.crynicite.fourth.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_fourth_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

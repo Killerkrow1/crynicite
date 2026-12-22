@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_first_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crynicite:crynicite_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "description": {
+      "translate": "advancement.crynicite.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "crynicite:crynicite_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.crynicite.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_first_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

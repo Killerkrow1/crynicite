@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:crynicite/root",
+  "criteria": {
+    "has_second_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crynicite:crynicite_scissorblades"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.crynicite.second.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "crynicite:crynicite_scissorblades",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.crynicite.second.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_second_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

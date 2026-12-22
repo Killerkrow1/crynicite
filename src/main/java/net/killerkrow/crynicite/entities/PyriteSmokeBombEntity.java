@@ -16,6 +16,8 @@ import net.minecraft.network.listener.ClientPlayPacketListener;
 import net.minecraft.network.packet.Packet;
 
 public class PyriteSmokeBombEntity extends ThrownItemEntity {
+    private int ticksAlive = 0;
+    private static final int MAX_AGE = 1200;
     public PyriteSmokeBombEntity(EntityType<? extends ThrownItemEntity> entityType, World world) {
         super(entityType, world);
     }
@@ -86,14 +88,12 @@ public class PyriteSmokeBombEntity extends ThrownItemEntity {
     @Override
     public void tick() {
         super.tick();
-        if (this.getWorld().isClient()) {
-            return;
+
+        if (!this.getWorld().isClient) {
+            this.ticksAlive++;
+            if (this.ticksAlive >= MAX_AGE) {
+                this.discard();
+            }
         }
-        // Check for the shooter
-//        Entity owner = this.getOwner();
-//        if (owner == null || owner.isRemoved()) {
-//            // Handles the missing owner safely or it will poof the item
-//            this.discard();
-//        }
     }
 }

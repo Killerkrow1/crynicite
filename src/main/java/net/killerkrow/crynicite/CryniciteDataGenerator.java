@@ -18,6 +18,7 @@ public class CryniciteDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModWorldGenerator::new);
 		pack.addProvider(ModItemTagProvider::new);
 		pack.addProvider(ModModelProvider::new);
+		pack.addProvider(ModAdvancementProvider::new);
 	}
 
 	@Override
